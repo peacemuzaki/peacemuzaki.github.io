@@ -1,0 +1,87 @@
+style>/* General/*
+    margin: 40px auto;
+    background: #a770d4;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+/* Typography */
+h1 {
+    color:black;
+    background-color: #87eeec; /* Soft off-white */
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 800px;
+}
+/* Profile Image */
+img {
+    border-radius: 4px;
+    display: block;
+    margin: 20px 0;
+    max-width: 100%;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+/* Table Design */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #87deed;
+    color: white
+    text-align; left:
+    padding 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+tr:hover {
+    background-color: #8be1f0;
+}
+
+/* Lists and Skills */
+ul, ol {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Links and Buttons */
+a {
+    color: #d4af37;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #b8962d;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    font-size: 0.9rem;
+    text-align: center;
+    color: #888;
+}
